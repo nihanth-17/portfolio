@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Puppala Nihanth Sai · Portfolio</title>
+  <meta name="description" content="Portfolio of Puppala Nihanth Sai, Java developer and B.Tech CSE (AI & DS) student." />
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <div class="cursor-dot" id="cursor-dot"></div>
+  <div class="cursor-ring" id="cursor-ring"></div>
+  <canvas id="cursor-particles"></canvas>
+  <div id="scroll-progress"></div>
+
+  <!-- NAV -->
+  <nav class="topnav">
+    <div class="nav-inner">
+      <a href="#top" class="brand"><span class="brand-dot">NS</span><span class="brand-name">Nihanth</span></a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#certifications">Certifications</a>
+      </div>
+      <button class="icon-btn" id="theme-btn" title="Toggle theme" aria-label="Toggle theme"><i class="fas fa-moon"></i></button>
+    </div>
+  </nav>
+
+  <main class="wrap" id="top">
+
+    <!-- PROFILE -->
+    <header class="card profile reveal tilt">
+      <div class="cover"></div>
+      <div class="profile-body">
+        <div class="avatar-wrap">
+          <img src="images/profile.webp" alt="Puppala Nihanth Sai" class="avatar-img"
+               onerror="this.style.display='none';this.nextElementSibling.style.display='grid'" />
+          <div class="avatar-fallback">NS</div>
+        </div>
+
+        <div class="profile-main">
+          <div class="profile-text">
+            <h1>Puppala Nihanth Sai</h1>
+            <p class="headline"><span id="typed"></span><span class="caret"></span></p>
+            <p class="meta"><i class="fas fa-graduation-cap"></i> B.Tech CSE (AI &amp; DS) · St Peters Engineering College · JNTUH</p>
+            <p class="meta"><i class="fas fa-calendar-check"></i> Graduating 2026</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary" href="mailto:nihanthsai4@gmail.com"><i class="fas fa-paper-plane"></i> Contact me</a>
+            <button class="btn btn-outline" id="copy-email"><i class="fas fa-copy"></i> Copy email</button>
+            <a class="btn btn-outline" href="https://github.com/nihanth-17" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
+            <a class="btn btn-outline" href="https://www.linkedin.com/in/puppala-nihanth-sai-68309a308" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> LinkedIn</a>
+          </div>
+        </div>
+
+        <div class="stats stagger">
+          <div class="stat tilt"><b data-count="8.69" data-decimals="2">0</b><span>CGPA</span></div>
+          <div class="stat tilt"><b data-count="3">0</b><span>Projects</span></div>
+          <div class="stat tilt"><b data-count="4">0</b><span>Certifications</span></div>
+          <div class="stat tilt"><b data-count="1">0</b><span>Internship</span></div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ABOUT -->
+    <section class="card section reveal tilt" id="about">
+      <h2><i class="fas fa-user"></i> About</h2>
+      <p class="about-text">Java developer with a strong foundation in OOP, DSA, and full-stack development. I build real-world solutions with clean code and a focus on measurable impact. I am eager to take on new challenges, develop innovative solutions, and build a successful career through continuous learning and adaptability to emerging technologies.</p>
+      <div class="cap-grid stagger">
+        <div class="cap tilt">
+          <i class="fas fa-server"></i>
+          <h4>Backend Engineering</h4>
+          <p>APIs and server-side logic with Java, Spring Boot and MySQL, including JWT authentication.</p>
+        </div>
+        <div class="cap tilt">
+          <i class="fas fa-chart-line"></i>
+          <h4>Data Analytics &amp; ML</h4>
+          <p>Regression, classification and NLP models, including multilingual sentiment analysis and ECU data.</p>
+        </div>
+        <div class="cap tilt">
+          <i class="fas fa-layer-group"></i>
+          <h4>Full-Stack Development</h4>
+          <p>Responsive interfaces in HTML, CSS and JavaScript, connected to backend services and WebSockets.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="card section reveal tilt" id="education">
+      <h2><i class="fas fa-graduation-cap"></i> Education</h2>
+      <div class="entry">
+        <div class="entry-ico"><i class="fas fa-university"></i></div>
+        <div class="entry-body">
+          <div class="entry-head">
+            <h3>St Peters Engineering College</h3>
+            <span class="pill">CGPA 8.69 / 10</span>
+          </div>
+          <p class="entry-sub">B.Tech in CSE (AI &amp; DS) · JNTUH</p>
+          <p class="entry-date">2022 – 2026</p>
+          <p class="entry-text">Built a strong foundation in Java programming, OOP, Data Structures &amp; Algorithms, DBMS, Operating Systems, and Computer Networks.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="card section reveal tilt" id="experience">
+      <h2><i class="fas fa-briefcase"></i> Experience</h2>
+      <div class="entry">
+        <div class="entry-ico"><i class="fas fa-terminal"></i></div>
+        <div class="entry-body">
+          <div class="entry-head">
+            <h3>Java Developer Intern</h3>
+          </div>
+          <p class="entry-sub">Pinnacle Labs · Internship</p>
+          <p class="entry-date">Jul 2025 – Aug 2025 · 4 weeks, virtual</p>
+          <p class="entry-text">Completed a Java development internship at Pinnacle Labs, where I worked on real-time projects to enhance my programming and problem-solving skills.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="card section reveal tilt" id="projects">
+      <h2><i class="fas fa-folder-open"></i> Projects</h2>
+      <div class="projects stagger">
+        <article class="project tilt">
+          <h3>Intelligent Vehicle Analytics for Real-Time Fuel Prediction &amp; Driving Profile Recognition</h3>
+          <div class="tags"><span>Java</span><span>ML</span><span>ECU Data</span></div>
+          <ul>
+            <li>Designed and developed a Java-based analytics system that ingests and processes real-time ECU data to predict fuel consumption and recognize driving profiles (aggressive, normal, eco).</li>
+            <li>Applied machine learning techniques, including regression and classification models, to vehicle sensor data to forecast fuel usage and classify driver behavior, delivering actionable insights for fuel efficiency optimization and driver coaching.</li>
+          </ul>
+        </article>
+        <article class="project tilt">
+          <h3>Smart Canteen Management System</h3>
+          <div class="tags"><span>Java</span><span>Spring Boot</span><span>MySQL</span><span>JavaScript</span></div>
+          <ul>
+            <li>Built a secure full-stack application with JWT authentication, featuring distinct Admin (analytics/inventory) and Customer (cart/ordering) workflows.</li>
+            <li>Utilized WebSockets for bi-directional, real-time order updates and Chart.js for dynamic data visualization.</li>
+            <li>Engineered a robust backend with relational database mapping, backend stock validation to prevent over-ordering, and automated activity audit logging.</li>
+          </ul>
+        </article>
+        <article class="project tilt">
+          <h3>Sentiment Analysis Project – Advanced Review Analytics</h3>
+          <div class="tags"><span>NLP</span><span>JavaScript</span><span>SQL</span></div>
+          <ul>
+            <li>Calculates the sentiments of product reviews and recommends the best product among a group of products.</li>
+            <li>Used natural language processing as the main domain, utilizing models like mBERT, XLM-RoBERTa, and DeBERTa to analyze reviews across multiple languages.</li>
+            <li>Mainly used JavaScript and SQL to build this project, along with web technologies like HTML and CSS.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="card section reveal tilt" id="skills">
+      <h2><i class="fas fa-cogs"></i> Skills</h2>
+      <div class="skills stagger">
+        <div class="skill tilt">
+          <div class="skill-top"><h4><i class="fas fa-coffee"></i> Core Java</h4><b>Advanced</b></div>
+          <div class="bar"><span data-fill="90"></span></div>
+          <div class="chips"><span>OOP Concepts</span><span>Multithreading</span><span>Exception Handling</span><span>Collections</span><span>Streams</span><span>Lambda Expressions</span></div>
+        </div>
+        <div class="skill tilt">
+          <div class="skill-top"><h4><i class="fas fa-code"></i> Languages &amp; Web</h4><b>Advanced</b></div>
+          <div class="bar"><span data-fill="85"></span></div>
+          <div class="chips"><span>Java</span><span>JavaScript</span><span>SQL</span><span>HTML</span><span>CSS</span></div>
+        </div>
+        <div class="skill tilt">
+          <div class="skill-top"><h4><i class="fas fa-database"></i> Databases &amp; Backend</h4><b>Strong</b></div>
+          <div class="bar"><span data-fill="82"></span></div>
+          <div class="chips"><span>MySQL</span><span>Spring Boot</span><span>REST APIs</span><span>JWT</span></div>
+        </div>
+        <div class="skill tilt">
+          <div class="skill-top"><h4><i class="fas fa-brain"></i> Core Subjects</h4><b>Strong</b></div>
+          <div class="bar"><span data-fill="88"></span></div>
+          <div class="chips"><span>Operating Systems</span><span>Computer Networks</span><span>DSA</span><span>DBMS</span><span>SDLC</span></div>
+        </div>
+        <div class="skill tilt">
+          <div class="skill-top"><h4><i class="fas fa-tools"></i> Developer Tools</h4><b>Strong</b></div>
+          <div class="bar"><span data-fill="84"></span></div>
+          <div class="chips"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Eclipse</span><span>IntelliJ IDEA</span></div>
+        </div>
+        <div class="skill tilt">
+          <div class="skill-top"><h4><i class="fas fa-users"></i> Soft Skills</h4><b>Excellent</b></div>
+          <div class="bar"><span data-fill="92"></span></div>
+          <div class="chips"><span>Problem Solving</span><span>Analytical Thinking</span><span>Quick Learner</span><span>Time Management</span><span>Adaptability</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section class="card section reveal tilt" id="certifications">
+      <h2><i class="fas fa-certificate"></i> Licenses &amp; Certifications</h2>
+      <div class="cert-grid stagger">
+        <figure class="cert tilt" data-title="Google Data Analytics">
+          <div class="cert-img"><img src="certs/google-data-analytics.webp" alt="Google Data Analytics certificate" loading="lazy" /></div>
+          <figcaption><h4>Google Data Analytics</h4><p>Coursera · Aug 2025</p></figcaption>
+        </figure>
+        <figure class="cert tilt" data-title="Java Development Internship">
+          <div class="cert-img"><img src="certs/pinnacle-internship.webp" alt="Pinnacle Labs internship certificate" loading="lazy" /></div>
+          <figcaption><h4>Java Development Internship</h4><p>Pinnacle Labs · Aug 2025</p></figcaption>
+        </figure>
+        <figure class="cert tilt" data-title="Introduction to Java">
+          <div class="cert-img"><img src="certs/dataflair-java.webp" alt="DataFlair Introduction to Java certificate" loading="lazy" /></div>
+          <figcaption><h4>Introduction to Java</h4><p>DataFlair · Oct 2024</p></figcaption>
+        </figure>
+        <figure class="cert tilt" data-title="Data Analysis using Excel">
+          <div class="cert-img"><img src="certs/data-analysis-excel.webp" alt="Data Analysis using Excel certificate" loading="lazy" /></div>
+          <figcaption><h4>Data Analysis using Excel</h4><p>Coursera · Feb 2025</p></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- CO-CURRICULAR -->
+    <section class="card section reveal tilt" id="activities">
+      <h2><i class="fas fa-trophy"></i> Co-Curricular</h2>
+      <ul class="check-list stagger">
+        <li>HackerRank Badges: Python, Java, C</li>
+        <li>CodeChef – Bronze Badge</li>
+        <li>Participated in CODE HUNT (St. Peters)</li>
+        <li>Sprouts.ai workshop (3-day training)</li>
+        <li>Hands-on workshop: "Applying Agile in real time"</li>
+      </ul>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="card footer reveal tilt">
+      <p>Let's connect</p>
+      <div class="socials">
+        <a href="https://github.com/nihanth-17" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/puppala-nihanth-sai-68309a308" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        <a href="mailto:nihanthsai4@gmail.com" title="Email" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        <a href="tel:+917989954815" title="Phone" aria-label="Phone"><i class="fas fa-phone-alt"></i></a>
+      </div>
+      <small>© <span id="year"></span> Puppala Nihanth Sai</small>
+    </footer>
+  </main>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lb-close" aria-label="Close"><i class="fas fa-times"></i></button>
+    <img alt="" />
+    <div class="lb-cap"></div>
+  </div>
+
+  <div class="toast" id="toast"><i class="fas fa-check-circle"></i> <span>Copied!</span></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
